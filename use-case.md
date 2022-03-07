@@ -1,4 +1,4 @@
 # Use Case
 
-![mukdaejang_usecase](https://user-images.githubusercontent.com/86653111/156994315-c6559d50-626d-471e-8189-a01ee0826b18.png)
+![mukdaejang_usecase](https://user-images.githubusercontent.com/86653111/156994523-4ceb40b2-09c6-49b6-b2fd-3fe4479f2013.png)
 
