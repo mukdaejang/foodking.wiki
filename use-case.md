@@ -1,4 +1,4 @@
 # Use Case
 
-<img width="720" alt="스크린샷 2022-03-07 오후 5 26 38" src="https://user-images.githubusercontent.com/86653111/156994788-f347a0ed-5e9b-43e0-89e7-71bd115ff77f.png">
+![스크린샷 2022-03-11 오전 2 00 13](https://user-images.githubusercontent.com/86653111/157715655-2ce33bb9-c91f-4b32-868d-f02146b3b9d7.png)
 
