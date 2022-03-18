@@ -1,0 +1,8 @@
+# Liked
+- 
+
+# Learned
+-
+
+# Lacked
+- 
