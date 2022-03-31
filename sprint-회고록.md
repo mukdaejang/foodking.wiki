@@ -1,5 +1,6 @@
+# 1차 (22 03 18) sprint 회고
 <details>
-<summary># 1차 (22 03 18) sprint</summary>
+<summary>Liked, Learned, Lacked</summary>
 
 ## 김효식
 ### Liked
@@ -49,7 +50,11 @@
 ***
 </details>
 
+
 # 2차(22/03/28) sprint
+<details>
+<summary>Liked, Learned, Lacked</summary>
+
 ## 김효식
 ### Liked
 - 알고 있던 개념이지만, 옆에서 코드 구현하는 것을 지켜보면서 기존의 개념을 보충할 수 있었습니다. (이벤트 전파, 인증인가, 프로미스)
@@ -101,8 +106,12 @@
 ### Lacked
 - 성능을 고려하지 못한 코드를 짜서 아쉽습니다. refactoring 과정에 usecallback, usememo를 적용해보려 합니다.
 ***
+</details>
 
 # 3차(22/04/01) sprint
+<details>
+<summary>Liked, Learned, Lacked</summary>
+
 ## 김효식
 ### Liked
 - 
@@ -156,3 +165,8 @@
 ### Lacked
 - 
 ***
+
+</details>
+
+
+
