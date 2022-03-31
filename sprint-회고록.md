@@ -1,5 +1,5 @@
 <details>
-<summary> 1차 (22 03 18) sprint</summary>
+<summary># 1차 (22 03 18) sprint</summary>
 
 ## 김효식
 ### Liked
