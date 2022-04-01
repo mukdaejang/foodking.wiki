@@ -51,7 +51,7 @@
 </details>
 
 
-# 2차(22/03/28) sprint
+# 2차(22/03/28) sprint 회고
 <details>
 <summary>Liked, Learned, Lacked</summary>
 
@@ -108,7 +108,7 @@
 ***
 </details>
 
-# 3차(22/04/01) sprint
+# 3차(22/04/01) sprint 회고
 <details>
 <summary>Liked, Learned, Lacked</summary>
 
